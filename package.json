@@ -1,0 +1,8 @@
+{
+  "name": "murmuration",
+  "version": "0.1.0",
+  "description": "A flock of starlings that writes your message in the sky.",
+  "type": "module",
+  "private": true,
+  "scripts": { "start": "python -m http.server 8080", "test": "node --test" }
+}
